@@ -1,7 +1,3 @@
----
-typora-root-url: img
----
-
 ### 环境要求  
 
 Eclipse Java EE IDE for Web Developers.  
