@@ -1,5 +1,5 @@
-Welcome to the jni4netDemo wiki!
-&nbsp;
+Welcome to the jni4netDemo wiki!  
+&nbsp;  
 jni4net
 Fast, object oriented, intraprocess bridge between JVM and CLR
 
