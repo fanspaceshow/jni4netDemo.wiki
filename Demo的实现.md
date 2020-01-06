@@ -19,7 +19,7 @@ Visual Studio 2013
 4. 新建compile文件夹（名字随意）将build.cmd，和你需要调用的所有dll文件复制到该文件夹下。
 5. 执行cmd命令 proxygen.exe  
 6. 执行build.cmd  
-7. 把生成好的jar包和dll复制到项目根目录下  
+7. 把生成好的jar包和dll，及所有原DLL文件都复制到项目根目录下  
 8. 写java代码调用
 
 
