@@ -20,8 +20,17 @@ Visual Studio 2013
 2. 创建Java项目  
 3. 将jni4net的dll和jar包文件复制到项目根目录下  
 ![20200106144200](img/20200106144200.png)
-4. 新建compile文件夹（名字随意）将build.cmd，和你需要调用的所有dll文件复制到该文件夹下。
-5. 执行cmd命令 proxygen.exe  
+4. 新建compile文件夹（名字随意）将build.cmd，和你需要调用的所有dll文件复制到该文件夹下。  
+![20200106144509](img/20200106144509.png)
+5. 执行cmd命令  
+打开cmd，将目录切换到刚解压出来的jni4net文件下的bin目录下，找到proxygen.exe  
+![20200106144034](img/20200106144034.png)  
+执行如下命令
+.\proxygen.exe "DLL所在路径" -wd "java项目根路径"
+```bat
+.\proxygen.exe E:\CWorkspace\PrintHelper\bin\Release\PrintHelper.dll -wd E:\compile -dp E:\CWorkspace\PrintHelper\bin\Release\O2S.Components.PDFRender4NET.dll
+```
+
 6. 执行build.cmd  
 7. 把生成好的jar包和dll，及所有原DLL文件都复制到项目根目录下  
 8. 写java代码调用
