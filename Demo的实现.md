@@ -39,6 +39,8 @@ Visual Studio 2013
 8. 写java代码调用
 代码见项目案例 [案例](https://github.com/fanspaceshow/jni4netDemo/blob/master/jni4netprint/src/com/test/circle/MyTest.java)
 
+9. 我已经写好bat文件，以后不需要手输命令，在这批处理文件里，配好路径，执行批处理即可。  
+![20200106144555](img/20200106144555.png)
 
 
 
