@@ -37,7 +37,7 @@ Visual Studio 2013
 ![20200106151314](img/20200106151314.png)
 
 8. 写java代码调用
-代码见项目案例
+代码见项目案例 [案例](https://github.com/fanspaceshow/jni4netDemo/blob/master/jni4netprint/src/com/test/circle/MyTest.java)
 
 
 
