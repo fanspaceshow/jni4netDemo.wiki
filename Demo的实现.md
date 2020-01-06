@@ -43,5 +43,3 @@ Version: Oxygen.2 Release (4.7.2)
 ![20200106144555](img/20200106144555.png)
 
 
-
-[jni4net调用net库](https://blog.csdn.net/HaQiaME/article/details/101058395)
