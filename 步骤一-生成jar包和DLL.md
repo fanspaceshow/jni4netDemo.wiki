@@ -35,7 +35,7 @@ Version: Oxygen.2 Release (4.7.2)
 ![20200106151148](img/20200106151148.png)
 
 7. 把生成好的jar包和dll，及所有原DLL文件都复制到项目根目录下  
-![20200106151314](img/20200106151314.png)
+![20200122093314](img/20200122093314.png)
 
 8. 写java代码调用
 代码见项目案例 [案例](https://github.com/fanspaceshow/jni4netDemo/blob/master/jni4netprint/src/com/test/circle/MyTest.java)
